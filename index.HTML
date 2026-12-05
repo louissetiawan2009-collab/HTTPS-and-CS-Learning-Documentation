@@ -2,19 +2,22 @@
 <html>
     <head> <!-- judul dari sebuah website, muncul pada tab -->
         <title>My First Web Page</title>  
-        <link rel= "icon" type="image/gif" href="image/learning/sitting_dog.gif"> <!-- adding icon on the head bar of the tab-->
+        <link rel= "icon" type="image/png" href="/HTML_CSS_LEARNING/HTTPS-and-CS-Learning-Documentation/image/1-4.png"> <!-- adding icon on the head bar of the tab-->
     </head>
     <body> <!-- visible content in the page -->
         <h1>Heading 1</h1> <!--  heading 1, the big one, "H" for heading-->
         <h2>Heading 2</h2> <!-- heading 2, the smaller one -->
-        
-        
+        <h3>Heading 3</h3> <!-- heading 3, the smallest one -->
+
+
         <hr> <!-- "HR" is for horizontal rule, to make a line -->
 
 
         <br> <!-- "BR" is for break, to make a line break -->
 
+<!--create garbage text:  Type "lorem" then press "tab" to make a garbage text-->
         <p> <!-- "P" is for put the paragraft to the website -->
+
             lorem ipsum dolor sit amet, consectetur adipiscing elit. 
             Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
             Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
@@ -23,7 +26,12 @@
         <pre> <!-- "PRE" is for preformatted text, to make the text look like what inside the vs code -->
             umamusume
             sono hashiri kata
+
+
+
             sono jigen no kazu
+
+
         </pre>
         <!--text formatting -->
         <pre>
@@ -39,7 +47,6 @@
             this is <tt>monopsaced</tt> text
             this is <mark style="background-color:darkturquoise"> marked</mark> text
         </pre>
-
 
 
 <!-- HYPERLINK-->
@@ -59,20 +66,19 @@ Umamuume pretty derby</a>
 Send Email</a>
         <br>
 
-
-
-
 <!-- Put image to the Website + ADD HYPERLINK-->
-<a href="image/1.mkv" target="_blank" title = "ojisan warwanai neko ep 1">
-  <img
-    src="image/learning/w.jpg"
-    alt="tsutsukakushi tsukiko IMAGE MAJI TENSHI!"
-    width="300"
-    style="height:auto;">
+<a href="/HTML_CSS_LEARNING/HTTPS-and-CS-Learning-Documentation/image/Otakudesu_YRYR--01_720p.mp4"
+target="_blank" 
+title = "YURU YURI EPS 1">
+<img
+src="/HTML_CSS_LEARNING/HTTPS-and-CS-Learning-Documentation/image/w.jpg"
+alt="Yuruyuri, hajimarimasu"
+width="300"
+style="height:auto;">
 </a>
 <!--this is the image hyperlink, yang diatas untuk masang gmbar ke website-->
 
-        <p>
+    <p>
         Mumumumumumumumumumuri desu! >< 
     </p>
 <!--input sound to the HTML. 
@@ -82,19 +88,27 @@ add "muted"in the end of the "audio"line if you want the music set to muted at d
 add "loop in the end of the "audio"line if you want to make the song keep looping "-->
 
         <audio controls>
-            <source src="Sound/learning/MUMUMUMUMUMUDESU - Bocchi The Rock! - Senpai Pikarou (128k).mp3" type = audio/mp3>
+            <source src="/HTML_CSS_LEARNING/HTTPS-and-CS-Learning-Documentation/Sound/MUMUMUMUMUMUDESU - Bocchi The Rock! - Senpai Pikarou (128k).mp3" type = audio/mp3>
         </audio>
         <!--add video format mp4, .webm, ogg-->
+        <a
+        title = "Yuru yuri omurake">
+
         <video 
-        width="320" height="default" autoplay controls muted loop>
-            <source src="video/learning/Subaru goes to buy ReZero (RePetit Episode 13) - Good Old Anime (1080p).mp4" type="video/mp4">
+        width="320" height="default"  controls muted loop>
+            <source src="/HTML_CSS_LEARNING/HTTPS-and-CS-Learning-Documentation/video/alamak.mkv" type="video/mp4">
         </video>
     </p>
 <!--grouping an HTML-->
-<!-- <span>- inline container to group elements-->
-<!-- <div>- block container to group elements-->
-    <h2> <span style = "background-color:green;"> umamusume bruh </span></h2>
-    <h1> <div style = "background-color:cyan;"> jagjagjagjagjagjaga </div></h1>
+<!-- <span>- inline container to group elements, see the color? only block the text-->
+<!-- <div>- block container to group elements, see the color: it block all the y axis-->
+    <!-- style is optional, cnan be deleted -->
+    <h2> <span style = "background-color:green;"> umamu sume bruh </span>nigga nigga nigga</h2>
+    <h1> <div style = "background-color:cyan;"> jagjagjagjagjagjaga </div>owh bruh</h1>
+    <p> <div style = "background-color:cyan;"> lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+            Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </div>owalah asu</p>
 <!-- Unordered List-->
 
     <h4>list anime waifu</h4>
@@ -142,8 +156,9 @@ add "loop in the end of the "audio"line if you want to make the song keep loopin
      </dl>
      <!--making Table in HTML-->
      <h3>Tabel Schedule</h3>
-     <table border ="2" style ="background-color : black">
-        <!--Table Row-->
+     <table border ="1" style ="background-color : black">
+        <!--table background color for all general is controlled by table border (black)-->
+        <!--Table Row color can be changed individually by changing the color below here-->
         <tr align ="right" style="background-color:lightblue">
             <!--Table header--> 
             <th width = "100"> senin</th>
@@ -164,8 +179,33 @@ add "loop in the end of the "audio"line if you want to make the song keep loopin
             <td>tidur</td>
             <td>mandi</td>
         </tr>
-
      </table>
+     <br>   
+     <br>
+     <!-- adding Hyperlink in button -->
+    <a 
+    href="https://youtu.be/PSVvN-k0i9c"
+    target="_blank"
+    title ="Senshadou!" >
+    <!-- adding button -->
+        <button
+        style = "background-color:lightblue; color:darkblue; border-radius: 25px; border: 2px solid darkblue; font-size: 25px;">
+        click me uwu :3
+     </button>
+    </a>
+    <br>
 
+
+    <br>
+    <!-- adding Javascript in button -->
+    <button
+    onclick="dothis()">
+    <p id="change">Toshinou Kyouko!</p>
+    <script>
+        function dothis() {
+            document.getElementById("change").innerHTML = "Sugiura Ayano!";
+        }
+    </script>
+    </button>
     </body>
 </html>
